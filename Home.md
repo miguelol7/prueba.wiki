@@ -1,4 +1,4 @@
-## 🚦 Welcome to the carreteras Wiki!
+# 🚦 Welcome to the carreteras Wiki!
 
 Bienvenido a la documentación oficial del proyecto **carreteras**, una aplicación inteligente diseñada para mejorar la movilidad y la seguridad vial en el departamento de un pueblo.  
 
