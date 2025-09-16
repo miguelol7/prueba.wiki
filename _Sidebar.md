@@ -4,4 +4,4 @@
 - [Introducción](Introducción)
 - [Descripcion General](Descripcion-General)
 - [Caracteristicas del sistema](Caracteristicas-del-sistema)
-- [Equipo](Equipo)
+- [Historias de usuario](Historias-de-usuario)
