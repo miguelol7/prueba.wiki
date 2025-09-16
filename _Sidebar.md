@@ -3,5 +3,5 @@
 - [Home](Home)
 - [Introducción](Introducción)
 - [Descripción General](Descripción-General)
-- [Historias de Usuario](Historias-de-Usuario)
+- [Caracteristicas del usuario](Caracteristicas-del-usuario)
 - [Equipo](Equipo)
